@@ -1,0 +1,3 @@
+Welcome to the cuba-libre wiki!
+
+El cubalibre (a veces también cuba libre) es un cóctel cubano resultante de la mezcla del ron con refresco de cola. En Argentina se le denomina Cubalibre, en Chile, además de cubalibre, se le denomina también roncola, en México se le llama solo cuba y en España se le conoce con idéntico término, 'cubalibre', aunque coloquialmente se refiere a él como cubata (en algunas comunidades del país este término, cubalibre y cubata, se ha ampliado a cualquier bebida resultante de mezclar refrescos y bebidas alcohólicas de alta graduación).
